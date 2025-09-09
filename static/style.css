@@ -1,0 +1,142 @@
+/* ################ GLOBAL ################ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f8f9fa;
+  --card-bg: #ffffff;
+  --text: #212529;
+  --accent: #0d6efd;
+  --border: #dee2e6;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ################ NAVBAR ################ */
+
+.navbar {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  color: var(--accent) !important;
+}
+
+.navbar .nav-link {
+  cursor: pointer;
+  border-radius: .4rem;
+  padding: 6px 12px !important;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar .nav-link:hover {
+  background: rgba(13,110,253,.12);
+  color: var(--accent) !important;
+  text-decoration: none; /* без underline */
+}
+
+/* ################ CARDS ################ */
+
+.pm-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  padding: 15px;
+  transition: .2s ease;
+}
+
+.pm-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.pm-card a {
+  color: var(--accent);
+  text-decoration: none; /* без underline */
+  border-radius: 4px;
+  padding: 2px 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.pm-card a:hover {
+  text-decoration: none; /* пак без underline */
+  background: rgba(13,110,253,0.12); /* фон при hover */
+  color: var(--accent);
+}
+
+.pm-card input {
+  background: #f1f3f5;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.pm-card input:focus {
+  border-color: var(--accent);
+  background: #fff;
+  outline: none;
+}
+
+.pm-title{
+  line-height:1.25em;      /* височина на реда */
+  max-height:2.5em;        /* 2 реда */
+  overflow:hidden;
+  text-overflow:ellipsis;
+  display:block;
+}
+
+/* ################ DROPDOWN ################ */
+
+.dropdown-toggle::after { display: none; }
+
+.dropdown-item.text-dark {
+  color: #212529 !important;
+}
+
+.dropdown-item.text-dark:hover {
+  background: rgba(0,0,0,.05);
+  color: #000 !important;
+}
+
+/* ################ MODALS ################ */
+
+.modal-content {
+  border-radius: .8rem;
+  border: 1px solid var(--border);
+}
+
+.modal-header {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-close.btn-close-white {
+  filter: invert(1);
+}
+
+/* ################ STRENGTH BAR ################ */
+
+.strength .bar {
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.strength .bar > div {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  transition: width .25s;
+}
